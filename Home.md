@@ -69,7 +69,7 @@ fun ifPossibleCreateRelease(version: String): Semver? = version.ifSemver {
 ```
 
 ## Development
-See (Development)[Development]
+See [[Development]]
 
 
 
